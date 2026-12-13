@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data — course-provided, not redistributable
+data/telepass_data.xlsx
+data/*.csv
+!data/README.md
+
+# Notebook side-effects
+df_final.csv
+model.png
+*.h5
+*.keras
