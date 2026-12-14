@@ -2,7 +2,7 @@
 
 **A conversion model on 23,069 car-insurance quotes, built to answer a strategy question: should Telepass expand its mobility ecosystem or become a direct insurer?**
 
-MSc Business Analytics coursework (SMM768, Bayes Business School) — the analysis, modelling and write-up are mine; the raw dataset was provided for the assignment.
+MSc Business Analytics coursework— the analysis, modelling and write-up are mine; the raw dataset was provided for the assignment.
 
 ---
 
@@ -129,8 +129,3 @@ jupyter lab notebooks/telepass_insurance_conversion.ipynb
 
 The EDA and logistic-regression sections run on pandas/scikit-learn alone; the neural-network sections need TensorFlow. Runtime is a few minutes on CPU.
 
-## Credits
-
-Group coursework (4-person team) for SMM768 *Digital Technologies & Business Transformation*, MSc Business Analytics, Bayes Business School (City, University of London). The dataset was provided by the module and is not redistributed here.
-
-*Maintainer's note: add one line here stating your own contribution before publishing — e.g. "My contribution: data preparation, feature engineering, and the neural-network track."*
